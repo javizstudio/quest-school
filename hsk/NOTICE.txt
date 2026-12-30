@@ -1,0 +1,13 @@
+words.json: vocabulary data for the Quest School Chinese (HSK) course.
+
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Built from the HSK vocabulary dataset by chinese-typing-practice.com
+  https://chinese-typing-practice.com/data/
+  https://github.com/marpalo/hsk-vocabulary-dataset/tree/c24f2d32b6d03a39423eae871d3197df0df1edc8
+  - word list, levels and official pinyin: transcription of the HSK 3.0 exam outline (2025), CC BY 4.0
+  - English meanings and measure words: CC-CEDICT (https://cc-cedict.org), CC BY-SA 4.0
+Changes: only HSK 3.0 levels 1 to 3; meanings shortened to the first senses; measure words taken out of the
+meanings; 20 glosses for numbered homographs written by Quest School. You may share and adapt words.json
+under the same licence.
